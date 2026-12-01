@@ -1,6 +1,6 @@
 {
   "name": "natural-sort",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "orders strings like a human would, file2 before file10",
   "type": "module",
   "main": "src/index.js",
